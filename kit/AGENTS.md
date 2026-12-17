@@ -22,8 +22,8 @@ Never use Claude Code's persistent memory system for this project. Durable guida
 
 ## Decisions
 When you need input on a decision:
-- First, pick the option you think is best and propose it. Start that message with `⭐ 1: `
-- Also list the alternatives you rejected, each with a brief reason why. Start each with `❌ n:`
+- First, pick the option you think is best and propose it. Start that message with `⭐ O1: `
+- Also list the alternatives you rejected, each with a brief reason why. Start each with `❌ On:` (`O2`, `O3`, ...), so option numbers stay distinct from other numbered items
 Then have a discussion.
 This formatting applies every time you present a decision, even a quick one — don't let a short or informal-feeling exchange skip it.
 
